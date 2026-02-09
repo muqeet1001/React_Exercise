@@ -32,12 +32,13 @@ function AppContent() {
   return (
     <div className={`min-h-screen bg-gray-800`}>
       <Navigation />
-      <div className='mx-auto px-4 py-8 text-white'>
+      <div className='mx-auto px-4 py-8 text-white flex flex-col items-center justify-center'>
         <header className='text-center mb-12 '>
           <h1 className='text-5xl font-bold mb-4 '>React props explained</h1>
           <p className='text-pink-900 text-xl underline'>A comprehensive guid to understanding props in react</p>
         </header>
         <BasicProps />
+        <ChildrenProps/>
       </div>
     </div>
   )
